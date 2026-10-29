@@ -48,7 +48,7 @@ Les données peuvent être diffusées dans les formats suivants :
 ## Documentation
 
 - [Standard complet CNIG v2.0](https://cnig.gouv.fr/gt-dessertes-pour-les-transports-de-bois-a18535.html)
-- [Page du schéma sur schema.data.gouv.fr](https://schema.data.gouv.fr/cnigfr/schema-desserte-transport-bois/)
+- [Page du schéma sur schema.data.gouv.fr](https://schema.data.gouv.fr/cnigfr/DessertesEnForet-schema/)
 - [Registre des mesures de qualité](https://data.geocatalogue.fr/ncl/mesuresQuaDoGeo)
 
 ## Producteurs de données
@@ -67,7 +67,7 @@ Les évolutions du standard sont pilotées par le [groupe de travail Dessertes e
 
 Pour toute question ou suggestion :
 - [Formulaire de contact du CNIG](https://cnig.gouv.fr/spip.php?page=contact)
-- GitHub du projet : [cnigfr/schema-dessertes-transport-de-bois](https://github.com/cnigfr/schema-dessertes-transport-de-bois)
+- GitHub du projet : [cnigfr/DessertesEnForet-schema](https://github.com/cnigfr/DessertesEnForet-schema)
 
 ## Licence
 
