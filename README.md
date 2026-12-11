@@ -14,7 +14,7 @@ Avec la parution de la **Loi Incendie**, le standard "Dessertes pour le transpor
 
 La loi Incendie (n° 2023-580 du 10/07/2023) vise à renforcer la prévention et la lutte contre l’intensification et l’extension du risque incendie. Elle exige que les informations relatives à la localisation et aux caractéristiques des dessertes forestières, des points d’eau et des pistes utilisables à des fins de défense contre l’incendie fassent l’objet d’une mise à jour tous les cinq ans pour chaque département. Elles doivent être mises à disposition gratuitement et librement sous une forme dématérialisée, sur un portail national commun, au plus tard le 1er janvier 2026.
 
-C’est pourquoi le GT Dessertes pour le transports de bois est relancé en 2025 afin de réviser le standard validé en 2019.
+C’est pourquoi le GT Dessertes pour le transports de bois a été relancé en 2025, afin de réviser le standard validé en 2019. **Le standard V2.0 est publié et disponible dans le dossier V2.0**
 
 Il oeuvre sous mandat de la **Commission Standards du Conseil National de l'Information Géolocalisée** (CNIG). Le **mandat du Groupe de Travail** peut être consulté [ici](https://github.com/cnigfr/schema-dessertes-transport-de-bois/blob/master/suivi/2025-02-06_1ere_reunion_pleniere/Projet%20Mandat%20CNIG_GT%20Dessertes.docx). La page dédiée de ce groupe sur le **site du CNIG** est accessible [ici](https://cnig.gouv.fr/gt-dessertes-pour-les-transports-de-bois-a18535.html). *Cette dernière est mise à jour moins rapidement que ce dépôt GitHub.* 
 
